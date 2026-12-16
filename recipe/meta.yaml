@@ -3,7 +3,7 @@
 
 package:
   name: r-charlatan
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 31f814f0011809becdfb7af81c8d790b0d5f661c2d7b4a608417a2f0b118ef5f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
